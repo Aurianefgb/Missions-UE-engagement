@@ -189,6 +189,20 @@
     body, a, header.page-head h1 { color: #111; }
     .assoc, footer { border-color: #ccc; }
   }
+
+  /* Partenaires des cafés + moteurs de recherche */
+  .cafe-partners { margin-top: 14px; padding: 12px 18px; background: rgba(255,255,255,0.14); border-radius: 20px; font-size: 0.88rem; font-weight: 600; }
+  .cafe-partners summary { cursor: pointer; font-weight: 800; }
+  .cafe-partners ul { margin: 10px 0 2px; padding-left: 18px; }
+  .cafe-partners li { margin: 4px 0; }
+  .finder { display: grid; grid-template-columns: 1fr; gap: 14px; margin-top: 34px; }
+  .find-card { background: #fff; color: var(--navy); border-radius: 26px; padding: 22px 26px; }
+  .find-card h2 { font-weight: 800; font-size: 1.1rem; line-height: 1.25; margin: 0 0 6px; }
+  .find-card p { margin: 0 0 12px; font-size: 0.9rem; font-weight: 600; }
+  .find-card ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; font-size: 0.88rem; font-weight: 600; }
+  .find-card a.find-link { color: var(--red-ink); font-weight: 800; }
+  .find-card a.find-link:hover { color: var(--navy); }
+  .finder-bottom { margin-top: 44px; }
 </style>
 </head>
 <body>
@@ -197,16 +211,12 @@
   <header class="page-head">
     <svg class="squiggle" viewBox="0 0 270 110" fill="none" aria-hidden="true"><path d="M10 70C40 5 85 5 105 55s60 60 90 0 40-50 65-20" stroke="#9AD0AF" stroke-width="16" stroke-linecap="round"/></svg>
     <h1>S'engager pendant l'année</h1>
-    <p class="intro">Accompagnement scolaire auprès d'enfants et d'adolescents, tutorat rémunéré, projets de vie de campus, ou solidarité entre étudiant·es : dix associations et dispositifs pour s'investir selon vos disponibilités. Contactez directement le responsable de la mission, ou candidatez en ligne.</p>
-    <div class="legend">
-      <span class="mark">🎓</span>
-      <span>Les missions marquées <strong>UE Engagement étudiant</strong> sont référencées par le Pôle Vie de Campus de l'Université Paris Cité et comptent pour l'UE libre engagement étudiant (30h minimum, sur un semestre ou l'année).</span>
-    </div>
+    <p class="intro">Accompagnement scolaire auprès d'enfants et d'adolescents, tutorat rémunéré, projets de vie de campus, ou solidarité entre étudiant·es : treize associations et dispositifs pour s'investir selon vos disponibilités. Contactez directement le responsable de la mission, ou candidatez en ligne.</p>
   </header>
 
   <section class="cafes" aria-labelledby="cafes-title">
     <h2 id="cafes-title">Venez en parler aux Cafés de l'engagement</h2>
-    <p class="sub">En janvier 2027, de 12h30 à 14h30 : un moment convivial pour échanger, découvrir comment s'engager à l'université et rencontrer d'autres étudiants.</p>
+    <p class="sub">En janvier 2027, de 12h30 à 14h30 : un moment convivial pour échanger, découvrir comment s'engager à l'université et rencontrer d'autres étudiants et partenaires. Venez à la rencontre de nos partenaires et découvrez les possibilités d'agir.</p>
     <div class="cafe-grid">
       <div class="cafe" style="--bg:var(--navy);--ink:#fff;--tile:var(--yellow);--tile-ink:var(--navy)">
         <div class="cafe-date"><small>Mardi</small><b>12</b><small>Janvier</small></div>
@@ -225,6 +235,23 @@
         <div><h3>Site de Malakoff</h3><p>Hall d'entrée</p></div>
       </div>
     </div>
+    <details class="cafe-partners">
+      <summary>Partenaires confirmés, campus par campus</summary>
+      <ul>
+        <li><strong>Boulogne (12 janvier)</strong> : Zup de Co, Réserve civique, cyclAvenir, Trouve ta voix, Ikairos, Youth ID</li>
+        <li><strong>Grands Moulins (14 janvier)</strong> : Zup de Co, Réserve civique, cyclAvenir, Trouve ta voix, Benenova, Maison des associations (13e), Entraide Scolaire Amicale, Les Œuvres de la Mie de Pain, Les Fourmis qui jardinent, Emmaus Connect, R.E.P.I 2000</li>
+        <li><strong>Lacretelle (19 janvier)</strong> : Zup de Co, Réserve civique, cyclAvenir</li>
+        <li><strong>Malakoff (21 janvier)</strong> : Zup de Co, Réserve civique, cyclAvenir, Youth ID</li>
+      </ul>
+    </details>
+  </section>
+
+  <section class="finder" aria-label="Associations de l'université">
+    <div class="find-card">
+      <h2>Les associations de l'université</h2>
+      <p>L'université recense de nombreuses associations étudiantes, sur des thématiques très variées.</p>
+      <a class="find-link" href="https://u-paris.fr/associations-etudiantes/" target="_blank" rel="noopener">Voir les associations étudiantes sur u-paris.fr</a>
+    </div>
   </section>
 
   <div class="filter-group">
@@ -234,7 +261,7 @@
       <button class="chip" data-filter="aide-devoirs">Aide aux devoirs</button>
       <button class="chip" data-filter="sorties">Sorties &amp; activités</button>
       <button class="chip" data-filter="visio">À distance / visio</button>
-      <button class="chip" data-filter="mentorat">Mentorat via plateforme</button>
+      <button class="chip" data-filter="mentorat">Mentorat</button>
       <button class="chip" data-filter="solidarite">Solidarité étudiante</button>
       <button class="chip" data-filter="projets">Projets &amp; vie de campus</button>
     </nav>
@@ -312,7 +339,6 @@
             <div class="badges">
               <span class="badge theme-badge">Aide aux devoirs</span>
               <span class="badge benevole-badge">🤝 Bénévolat</span>
-              <span class="badge uni-badge">🎓 UE Engagement étudiant</span>
             </div>
           </div>
           <p class="desc">Accompagner de façon individuelle et collective un groupe de 15 collégiens/lycéens dans leurs devoirs, en lien avec la coordinatrice jeunesse. Mission souple : possibilité de ne venir qu'un jour par semaine.</p>
@@ -339,7 +365,6 @@
             <div class="badges">
               <span class="badge theme-badge">Aide aux devoirs</span>
               <span class="badge benevole-badge">🤝 Bénévolat</span>
-              <span class="badge uni-badge">🎓 UE Engagement étudiant</span>
             </div>
           </div>
           <p class="desc">Accompagner les devoirs, coanimer des jeux et ateliers éducatifs, et participer ponctuellement aux sorties de l'association, dans un cadre bienveillant.</p>
@@ -366,7 +391,6 @@
             <div class="badges">
               <span class="badge theme-badge">Aide aux devoirs</span>
               <span class="badge benevole-badge">🤝 Bénévolat</span>
-              <span class="badge uni-badge">🎓 UE Engagement étudiant</span>
             </div>
           </div>
           <p class="desc">Aider 2 ou 3 élèves de 6<sup>e</sup>/5<sup>e</sup> à faire leurs devoirs, montrer des méthodes de travail, aux côtés d'un bénévole permanent. Toujours les mêmes élèves d'une semaine sur l'autre.</p>
@@ -383,7 +407,6 @@
             <div class="badges">
               <span class="badge theme-badge">Sorties &amp; activités</span>
               <span class="badge benevole-badge">🤝 Bénévolat</span>
-              <span class="badge uni-badge">🎓 UE Engagement étudiant</span>
             </div>
           </div>
           <p class="desc">Co-animer avec 2 bénévoles permanents une sortie musée ou exposition pour un groupe de 15 à 20 enfants du CP à la 3<sup>e</sup>, au départ et au retour de Sèvres. 5 à 7 sorties programmées dans l'année.</p>
@@ -400,7 +423,6 @@
             <div class="badges">
               <span class="badge theme-badge">À distance / visio</span>
               <span class="badge benevole-badge">🤝 Bénévolat</span>
-              <span class="badge uni-badge">🎓 UE Engagement étudiant</span>
             </div>
           </div>
           <p class="desc">Aider un collégien ou lycéen en visioconférence — matières scientifiques, anglais ou histoire-géo selon le profil. Vient en complément d'un accompagnement en présentiel au collège de Sèvres.</p>
@@ -468,6 +490,31 @@
 
     <section class="assoc">
       <div class="assoc-head">
+        <h2>Association HÉRITAGE</h2>
+        <p class="assoc-loc">Ivry-sur-Seine · égalité des chances</p>
+      </div>
+      <div class="missions">
+        <article class="mission" data-theme="mentorat" data-status="benevole">
+          <div class="mission-top">
+            <h3>Mentorat bénévole de collégiens et de lycéens</h3>
+            <div class="badges">
+              <span class="badge theme-badge">Mentorat</span>
+              <span class="badge benevole-badge">🤝 Bénévolat</span>
+            </div>
+          </div>
+          <p class="desc">Accompagner des collégiens et lycéens dans leurs révisions, leur méthodologie, leur orientation et leur confiance en eux. Cours manqués, blocus, absences d'enseignants : certains jeunes accumulent des difficultés alors qu'ils passeront les mêmes examens que les autres. Ouvert aux étudiant·es de toutes filières.</p>
+          <dl class="facts">
+            <div><dt>Public</dt><dd>Collégiens et lycéens</dd></div>
+            <div><dt>Quand</dt><dd>Engagement flexible, selon vos disponibilités</dd></div>
+            <div><dt>Où</dt><dd>En présentiel à Ivry-sur-Seine ou à distance</dd></div>
+          </dl>
+        </article>
+      </div>
+      <div class="contact"><strong>Inscription —</strong> <a href="https://forms.gle/REvHASZ2nQyGBs9ZA" target="_blank" rel="noopener">formulaire en ligne</a> · questions : <a href="mailto:contact@heritage-asso.fr">contact@heritage-asso.fr</a></div>
+    </section>
+
+    <section class="assoc">
+      <div class="assoc-head">
         <h2>Parkours</h2>
         <p class="assoc-loc">Missions en établissement, partout en France</p>
       </div>
@@ -529,7 +576,6 @@
             <div class="badges">
               <span class="badge theme-badge">Projets &amp; vie de campus</span>
               <span class="badge benevole-badge">🤝 Bénévolat</span>
-              <span class="badge uni-badge">🎓 UE Engagement étudiant</span>
             </div>
           </div>
           <p class="desc">Contribuer à la conception, aux tests et à l'animation d'un escape game pédagogique sur la transition écologique des entreprises : scénographie, fabrication d'objets au FabLab, tests en conditions réelles, puis animation en tant que maître·sse du jeu si vous le souhaitez. Aucune compétence technique requise.</p>
@@ -556,7 +602,6 @@
             <div class="badges">
               <span class="badge theme-badge">Projets &amp; vie de campus</span>
               <span class="badge benevole-badge">🤝 Bénévolat</span>
-              <span class="badge uni-badge">🎓 UE Engagement étudiant</span>
             </div>
           </div>
           <p class="desc">Diffuser l'information culturelle auprès des étudiant·es et des associations étudiantes des différents campus : affiches et flyers, réseaux sociaux (Instagram), et présence sur les forums, stands et spectacles.</p>
@@ -571,20 +616,48 @@
       <div class="contact"><strong>Contact —</strong> Christiane Fortassin · <a href="mailto:christiane.fortassin@u-pariscite.fr">christiane.fortassin@u-pariscite.fr</a> · <a href="tel:0157276436">01 57 27 64 36</a></div>
     </section>
 
+    <section class="assoc">
+      <div class="assoc-head">
+        <h2>UFR EILA</h2>
+        <p class="assoc-loc">Mission Engagement étudiant 2026-2027</p>
+      </div>
+      <div class="missions">
+        <article class="mission" data-theme="projets" data-status="benevole">
+          <div class="mission-top">
+            <h3>Préparer une alternance : guide pratique pour les candidats et les entreprises</h3>
+            <div class="badges">
+              <span class="badge theme-badge">Projets &amp; vie de campus</span>
+              <span class="badge benevole-badge">🤝 Bénévolat</span>
+            </div>
+          </div>
+          <p class="desc">Concevoir un guide pratique qui accompagne candidats et entreprises jusqu'à la signature du contrat d'alternance : entretiens avec des alternants (notamment des M2), des tuteurs et des recruteurs, vérification des étapes à partir des sources institutionnelles, conception d'un guide accessible, puis tests auprès d'étudiant·es et de professionnel·les.</p>
+          <dl class="facts">
+            <div><dt>Public</dt><dd>Volontaires de M1</dd></div>
+            <div><dt>Compétences</dt><dd>Entretiens utilisateurs, langage clair, accessibilité documentaire, tests d'utilisabilité (UX)</dd></div>
+            <div><dt>Quand</dt><dd>Un semestre, de janvier à avril · travail réparti selon les étapes du projet</dd></div>
+            <div><dt>Engagement</dt><dd>30h par étudiant</dd></div>
+          </dl>
+        </article>
+      </div>
+      <div class="contact"><strong>Contact —</strong> Ismael Ramos Ruiz · <a href="mailto:ismael.ramos@u-pariscite.fr">ismael.ramos@u-pariscite.fr</a></div>
+    </section>
+
   </main>
 
-  <div class="discover">
-    <span class="mark">🧭</span>
-    <div>
-      <h2>D'autres associations à découvrir</h2>
-      <p>Cette page ne couvre que les missions transmises au Pôle Vie de Campus et quelques appels à bénévolat repérés. L'université recense bien d'autres associations étudiantes, sur des thématiques très variées.</p>
-      <a href="https://u-paris.fr/associations-etudiantes/" target="_blank" rel="noopener">Voir toutes les associations étudiantes sur u-paris.fr</a>
-      <p style="margin:14px 0 0">Pour chercher d'autres missions de bénévolat, vous pouvez aussi consulter <a href="https://www.jeveuxaider.gouv.fr" target="_blank" rel="noopener">JeVeuxAider.gouv.fr</a> et <a href="https://www.benenova.fr" target="_blank" rel="noopener">Benenova</a>.</p>
+  <section class="finder finder-bottom" aria-label="Moteurs de recherche de nos partenaires">
+    <div class="find-card">
+      <h2>Moteurs de recherche de nos partenaires</h2>
+      <p>Pour trouver d'autres missions de bénévolat selon vos envies et vos disponibilités.</p>
+      <ul>
+        <li><a class="find-link" href="https://www.benenova.fr/" target="_blank" rel="noopener">Benenova</a> : des missions courtes, « à la carte »</li>
+        <li><a class="find-link" href="https://www.jeveuxaider.gouv.fr/" target="_blank" rel="noopener">JeVeuxAider.gouv.fr</a> : la plateforme publique du bénévolat</li>
+        <li><a class="find-link" href="https://trouvetamission.gouv.fr/" target="_blank" rel="noopener">Trouve ta mission</a> : tout l'engagement public au même endroit</li>
+      </ul>
     </div>
-  </div>
+  </section>
 
   <footer>
-    Page compilée à partir des affiches et fiches de mission transmises par les associations. Page mise à jour le 2 décembre 2026 — à actualiser à mesure que de nouvelles missions arrivent.
+    Page compilée à partir des affiches et fiches de mission transmises par les associations. Page mise à jour le 11 décembre 2026 — à actualiser à mesure que de nouvelles missions arrivent.<br>Une question ? <a href="mailto:ue.engagement@u-pariscite.fr">ue.engagement@u-pariscite.fr</a>
   </footer>
 
 </div>
